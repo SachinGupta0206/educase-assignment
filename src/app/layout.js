@@ -1,11 +1,11 @@
 import "./globals.css";
-import { Rubik } from 'next/font/google'
+import { Rubik } from "next/font/google";
 
 export const rubik = Rubik({
-  subsets: ['latin'],
-  weight: ['400', '500', '700'], // Customize as needed
-  variable: '--font-rubik',      // Optional for Tailwind
-})
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-rubik",
+});
 
 export const metadata = {
   title: "Create Next App",
@@ -15,11 +15,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`antialiased ${rubik.variable}`}
-      >
-        {children}
-      </body>
+      <body className={`antialiased ${rubik.variable}`}>{children}</body>
     </html>
   );
 }
